@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04 10:31:22",
+  "generatedAt": "2026-12-04 21:48:37",
   "timezone": "Asia/Shanghai",
   "status": "技术指标生成成功",
   "allowTechnicalAnalysis": true,
@@ -8,8 +8,8 @@
       "code": "SZ.002460",
       "name": "赣锋锂业",
       "latestQuote": {
-        "price": 34.42,
-        "timestamp": "2026-12-04 10:31:18",
+        "price": 33.0,
+        "timestamp": "2026-12-04 16:14:57",
         "verificationPassed": true
       },
       "timeframes": {
@@ -26,15 +26,15 @@
             "passed": true,
             "sameTradingDate": true,
             "latestQuote": {
-              "price": 34.42,
-              "timestamp": "2026-12-04 10:31:18"
+              "price": 33.0,
+              "timestamp": "2026-12-04 16:14:57"
             },
             "selectedLastBar": {
-              "close": 34.41,
-              "timestamp": "2026-12-04 10:45:00"
+              "close": 33.0,
+              "timestamp": "2026-12-04 15:00:00"
             },
-            "latestQuoteDifference": 0.01,
-            "latestQuoteDifferencePct": 0.0291,
+            "latestQuoteDifference": 0.0,
+            "latestQuoteDifferencePct": 0.0,
             "crossSource": {
               "otherClose": null,
               "otherTimestamp": null,
@@ -46,57 +46,57 @@
           "analysis": {
             "barsCount": 240,
             "latestBar": {
-              "timestamp": "2026-12-04 10:45:00",
-              "open": 34.46,
-              "high": 34.46,
-              "low": 34.41,
-              "close": 34.41,
-              "volume": 253500.0
+              "timestamp": "2026-12-04 15:00:00",
+              "open": 33.09,
+              "high": 33.14,
+              "low": 33.0,
+              "close": 33.0,
+              "volume": 2841240.0
             },
             "ma": {
               "ma5": {
-                "value": 34.602,
+                "value": 33.07,
                 "direction": "向下"
               },
               "ma10": {
-                "value": 34.797,
+                "value": 33.264,
                 "direction": "向下"
               },
               "ma20": {
-                "value": 34.9105,
+                "value": 33.9545,
                 "direction": "向下"
               },
               "ma60": {
-                "value": 34.635833,
-                "direction": "向上"
+                "value": 34.414667,
+                "direction": "向下"
               }
             },
             "macd": {
-              "dif": -0.027431,
-              "dea": 0.059616,
-              "histogram": -0.174094,
+              "dif": -0.46323,
+              "dea": -0.367419,
+              "histogram": -0.19162,
               "state": "空头",
-              "histogramDirection": "扩大",
+              "histogramDirection": "缩小",
               "previous": {
-                "dif": 0.004066,
-                "dea": 0.081378,
-                "histogram": -0.154622
+                "dif": -0.457036,
+                "dea": -0.343467,
+                "histogram": -0.227138
               }
             },
-            "rsi14": 39.8835,
+            "rsi14": 26.5201,
             "boll20": {
-              "upper": 35.34425,
-              "middle": 34.9105,
-              "lower": 34.47675,
-              "position": "下轨之外",
-              "bandwidthPct": 2.484925
+              "upper": 35.515621,
+              "middle": 33.9545,
+              "lower": 32.393379,
+              "position": "中轨下方",
+              "bandwidthPct": 9.195371
             },
             "volume": {
-              "latest": 253500.0,
-              "average5": 2720139.8,
-              "average20": 2092361.45,
-              "ratioToAverage5": 0.0932,
-              "ratioToAverage20": 0.1212
+              "latest": 2841240.0,
+              "average5": 1898200.0,
+              "average20": 2251094.3,
+              "ratioToAverage5": 1.4968,
+              "ratioToAverage20": 1.2622
             },
             "technicalState": {
               "label": "偏弱",
@@ -118,15 +118,15 @@
             "passed": true,
             "sameTradingDate": true,
             "latestQuote": {
-              "price": 34.42,
-              "timestamp": "2026-12-04 10:31:18"
+              "price": 33.0,
+              "timestamp": "2026-12-04 16:14:57"
             },
             "selectedLastBar": {
-              "close": 34.41,
-              "timestamp": "2026-12-04 11:30:00"
+              "close": 33.0,
+              "timestamp": "2026-12-04 15:00:00"
             },
-            "latestQuoteDifference": 0.01,
-            "latestQuoteDifferencePct": 0.0291,
+            "latestQuoteDifference": 0.0,
+            "latestQuoteDifferencePct": 0.0,
             "crossSource": {
               "otherClose": null,
               "otherTimestamp": null,
@@ -138,68 +138,68 @@
           "analysis": {
             "barsCount": 240,
             "latestBar": {
-              "timestamp": "2026-12-04 11:30:00",
-              "open": 34.46,
-              "high": 34.46,
-              "low": 34.41,
-              "close": 34.41,
-              "volume": 253500.0
+              "timestamp": "2026-12-04 15:00:00",
+              "open": 32.93,
+              "high": 33.27,
+              "low": 32.9,
+              "close": 33.0,
+              "volume": 7297100.0
             },
             "ma": {
               "ma5": {
-                "value": 34.792,
+                "value": 33.846,
                 "direction": "向下"
               },
               "ma10": {
-                "value": 34.754,
-                "direction": "向上"
+                "value": 34.354,
+                "direction": "向下"
               },
               "ma20": {
-                "value": 34.4215,
-                "direction": "向上"
+                "value": 34.3415,
+                "direction": "向下"
               },
               "ma60": {
-                "value": 33.900333,
+                "value": 33.795167,
                 "direction": "向下"
               }
             },
             "macd": {
-              "dif": 0.357213,
-              "dea": 0.353552,
-              "histogram": 0.007323,
-              "state": "多头",
-              "histogramDirection": "缩小",
+              "dif": 0.055593,
+              "dea": 0.258211,
+              "histogram": -0.405237,
+              "state": "空头",
+              "histogramDirection": "扩大",
               "previous": {
-                "dif": 0.400957,
-                "dea": 0.352636,
-                "histogram": 0.096641
+                "dif": 0.166499,
+                "dea": 0.308866,
+                "histogram": -0.284734
               }
             },
-            "rsi14": 53.0291,
+            "rsi14": 38.8817,
             "boll20": {
-              "upper": 35.401179,
-              "middle": 34.4215,
-              "lower": 33.441821,
-              "position": "中轨下方",
-              "bandwidthPct": 5.692251
+              "upper": 35.562013,
+              "middle": 34.3415,
+              "lower": 33.120987,
+              "position": "下轨之外",
+              "bandwidthPct": 7.108091
             },
             "volume": {
-              "latest": 253500.0,
-              "average5": 5771251.4,
-              "average20": 9032182.55,
-              "ratioToAverage5": 0.0439,
-              "ratioToAverage20": 0.0281
+              "latest": 7297100.0,
+              "average5": 9004377.2,
+              "average20": 9090109.9,
+              "ratioToAverage5": 0.8104,
+              "ratioToAverage20": 0.8028
             },
             "technicalState": {
-              "label": "震荡",
-              "score": 1,
+              "label": "偏弱",
+              "score": -3,
               "note": "仅为指标状态汇总，不直接等同于买卖指令"
             }
           }
         },
         "1d": {
           "timeframe": "1d",
-          "selectedSource": "tencent",
+          "selectedSource": "sina",
           "availableSources": [
             "sina",
             "tencent"
@@ -209,77 +209,77 @@
             "passed": true,
             "sameTradingDate": true,
             "latestQuote": {
-              "price": 34.42,
-              "timestamp": "2026-12-04 10:31:18"
+              "price": 33.0,
+              "timestamp": "2026-12-04 16:14:57"
             },
             "selectedLastBar": {
-              "close": 34.44,
+              "close": 33.0,
               "timestamp": "2026-12-04"
             },
-            "latestQuoteDifference": 0.02,
-            "latestQuoteDifferencePct": 0.0581,
+            "latestQuoteDifference": 0.0,
+            "latestQuoteDifferencePct": 0.0,
             "crossSource": {
-              "otherClose": 35.0,
-              "otherTimestamp": "2026-12-03",
-              "difference": 0.56,
-              "differencePct": 1.626,
-              "passed": false
+              "otherClose": 33.0,
+              "otherTimestamp": "2026-12-04",
+              "difference": 0.0,
+              "differencePct": 0.0,
+              "passed": true
             }
           },
           "analysis": {
-            "barsCount": 261,
+            "barsCount": 260,
             "latestBar": {
               "timestamp": "2026-12-04",
               "open": 34.75,
               "high": 35.04,
-              "low": 34.38,
-              "close": 34.44,
-              "volume": 136186.0
+              "low": 32.9,
+              "close": 33.0,
+              "volume": 39827278.0
             },
             "ma": {
               "ma5": {
-                "value": 34.624,
-                "direction": "向上"
+                "value": 34.336,
+                "direction": "向下"
               },
               "ma10": {
-                "value": 33.646,
-                "direction": "向上"
+                "value": 33.502,
+                "direction": "向下"
               },
               "ma20": {
-                "value": 34.608,
+                "value": 34.536,
                 "direction": "向下"
               },
               "ma60": {
-                "value": 39.516833,
+                "value": 39.492833,
                 "direction": "向下"
               }
             },
             "macd": {
-              "dif": -1.103098,
-              "dea": -1.498056,
-              "histogram": 0.789916,
+              "dif": -1.218055,
+              "dea": -1.521156,
+              "histogram": 0.606202,
               "state": "多头",
-              "histogramDirection": "扩大",
+              "histogramDirection": "缩小",
               "previous": {
-                "dif": -1.207027,
-                "dea": -1.596795,
-                "histogram": 0.779536
+                "dif": -1.20712,
+                "dea": -1.596931,
+                "histogram": 0.779623
               }
             },
-            "rsi14": 44.6226,
+            "rsi14": 39.2778,
             "boll20": {
-              "upper": 37.811527,
-              "middle": 34.608,
-              "lower": 31.404473,
+              "upper": 37.815228,
+              "middle": 34.536,
+              "lower": 31.256772,
               "position": "中轨下方",
-              "bandwidthPct": 18.513215
+              "bandwidthPct": 18.990201
             },
             "volume": {
-              "latest": 136186.0,
-              "average5": 311187.0,
-              "average20": 305284.5,
-              "ratioToAverage5": 0.4376,
-              "ratioToAverage20": 0.4461
+              "latest": 39827278.0,
+              "average5": 36360439.6,
+              "average20": 31838874.35,
+              "ratioToAverage5": 1.0953,
+              "ratioToAverage20": 1.2509
             },
             "technicalState": {
               "label": "震荡",
@@ -296,8 +296,8 @@
       "code": "SH.601600",
       "name": "中国铝业",
       "latestQuote": {
-        "price": 7.74,
-        "timestamp": "2026-12-04 10:31:16",
+        "price": 7.59,
+        "timestamp": "2026-12-04 16:14:49",
         "verificationPassed": true
       },
       "timeframes": {
@@ -314,12 +314,12 @@
             "passed": true,
             "sameTradingDate": true,
             "latestQuote": {
-              "price": 7.74,
-              "timestamp": "2026-12-04 10:31:16"
+              "price": 7.59,
+              "timestamp": "2026-12-04 16:14:49"
             },
             "selectedLastBar": {
-              "close": 7.74,
-              "timestamp": "2026-12-04 10:45:00"
+              "close": 7.59,
+              "timestamp": "2026-12-04 15:00:00"
             },
             "latestQuoteDifference": 0.0,
             "latestQuoteDifferencePct": 0.0,
@@ -334,57 +334,57 @@
           "analysis": {
             "barsCount": 240,
             "latestBar": {
-              "timestamp": "2026-12-04 10:45:00",
-              "open": 7.74,
-              "high": 7.75,
-              "low": 7.73,
-              "close": 7.74,
-              "volume": 1370943.0
+              "timestamp": "2026-12-04 15:00:00",
+              "open": 7.61,
+              "high": 7.64,
+              "low": 7.59,
+              "close": 7.59,
+              "volume": 16233700.0
             },
             "ma": {
               "ma5": {
-                "value": 7.766,
+                "value": 7.606,
                 "direction": "向下"
               },
               "ma10": {
-                "value": 7.786,
+                "value": 7.619,
                 "direction": "向下"
               },
               "ma20": {
-                "value": 7.791,
+                "value": 7.6945,
                 "direction": "向下"
               },
               "ma60": {
-                "value": 7.786667,
+                "value": 7.759667,
                 "direction": "向下"
               }
             },
             "macd": {
-              "dif": -0.006672,
-              "dea": 0.00047,
-              "histogram": -0.014284,
+              "dif": -0.050263,
+              "dea": -0.041688,
+              "histogram": -0.01715,
               "state": "空头",
-              "histogramDirection": "扩大",
+              "histogramDirection": "缩小",
               "previous": {
-                "dif": -0.003162,
-                "dea": 0.002255,
-                "histogram": -0.010834
+                "dif": -0.04929,
+                "dea": -0.039544,
+                "histogram": -0.019493
               }
             },
-            "rsi14": 39.2478,
+            "rsi14": 23.023,
             "boll20": {
-              "upper": 7.832905,
-              "middle": 7.791,
-              "lower": 7.749095,
-              "position": "下轨之外",
-              "bandwidthPct": 1.07572
+              "upper": 7.863079,
+              "middle": 7.6945,
+              "lower": 7.525921,
+              "position": "中轨下方",
+              "bandwidthPct": 4.381814
             },
             "volume": {
-              "latest": 1370943.0,
-              "average5": 11289228.4,
-              "average20": 7508883.3,
-              "ratioToAverage5": 0.1214,
-              "ratioToAverage20": 0.1826
+              "latest": 16233700.0,
+              "average5": 7823678.6,
+              "average20": 10109629.35,
+              "ratioToAverage5": 2.0749,
+              "ratioToAverage20": 1.6058
             },
             "technicalState": {
               "label": "偏弱",
@@ -406,12 +406,12 @@
             "passed": true,
             "sameTradingDate": true,
             "latestQuote": {
-              "price": 7.74,
-              "timestamp": "2026-12-04 10:31:16"
+              "price": 7.59,
+              "timestamp": "2026-12-04 16:14:49"
             },
             "selectedLastBar": {
-              "close": 7.74,
-              "timestamp": "2026-12-04 11:30:00"
+              "close": 7.59,
+              "timestamp": "2026-12-04 15:00:00"
             },
             "latestQuoteDifference": 0.0,
             "latestQuoteDifferencePct": 0.0,
@@ -426,68 +426,68 @@
           "analysis": {
             "barsCount": 240,
             "latestBar": {
-              "timestamp": "2026-12-04 11:30:00",
-              "open": 7.74,
-              "high": 7.75,
-              "low": 7.73,
-              "close": 7.74,
-              "volume": 1370943.0
+              "timestamp": "2026-12-04 15:00:00",
+              "open": 7.61,
+              "high": 7.64,
+              "low": 7.58,
+              "close": 7.59,
+              "volume": 33138993.0
             },
             "ma": {
               "ma5": {
-                "value": 7.782,
+                "value": 7.686,
                 "direction": "向下"
               },
               "ma10": {
-                "value": 7.786,
+                "value": 7.744,
                 "direction": "向下"
               },
               "ma20": {
-                "value": 7.783,
-                "direction": "向上"
+                "value": 7.76,
+                "direction": "向下"
               },
               "ma60": {
-                "value": 7.733833,
+                "value": 7.720833,
                 "direction": "向下"
               }
             },
             "macd": {
-              "dif": 0.021298,
-              "dea": 0.02459,
-              "histogram": -0.006583,
+              "dif": -0.010171,
+              "dea": 0.013167,
+              "histogram": -0.046676,
               "state": "空头",
               "histogramDirection": "扩大",
               "previous": {
-                "dif": 0.026407,
-                "dea": 0.025413,
-                "histogram": 0.001988
+                "dif": 0.001756,
+                "dea": 0.019002,
+                "histogram": -0.034492
               }
             },
-            "rsi14": 48.7436,
+            "rsi14": 37.2862,
             "boll20": {
-              "upper": 7.838172,
-              "middle": 7.783,
-              "lower": 7.727828,
-              "position": "中轨下方",
-              "bandwidthPct": 1.417768
+              "upper": 7.890231,
+              "middle": 7.76,
+              "lower": 7.629769,
+              "position": "下轨之外",
+              "bandwidthPct": 3.356458
             },
             "volume": {
-              "latest": 1370943.0,
-              "average5": 24014569.8,
-              "average20": 38001818.15,
-              "ratioToAverage5": 0.0571,
-              "ratioToAverage20": 0.0361
+              "latest": 33138993.0,
+              "average5": 40438517.4,
+              "average20": 37893697.8,
+              "ratioToAverage5": 0.8195,
+              "ratioToAverage20": 0.8745
             },
             "technicalState": {
-              "label": "震荡",
-              "score": -2,
+              "label": "偏弱",
+              "score": -4,
               "note": "仅为指标状态汇总，不直接等同于买卖指令"
             }
           }
         },
         "1d": {
           "timeframe": "1d",
-          "selectedSource": "tencent",
+          "selectedSource": "sina",
           "availableSources": [
             "sina",
             "tencent"
@@ -497,77 +497,77 @@
             "passed": true,
             "sameTradingDate": true,
             "latestQuote": {
-              "price": 7.74,
-              "timestamp": "2026-12-04 10:31:16"
+              "price": 7.59,
+              "timestamp": "2026-12-04 16:14:49"
             },
             "selectedLastBar": {
-              "close": 7.74,
+              "close": 7.59,
               "timestamp": "2026-12-04"
             },
             "latestQuoteDifference": 0.0,
             "latestQuoteDifferencePct": 0.0,
             "crossSource": {
-              "otherClose": 7.83,
-              "otherTimestamp": "2026-12-03",
-              "difference": 0.09,
-              "differencePct": 1.1628,
-              "passed": false
+              "otherClose": 7.59,
+              "otherTimestamp": "2026-12-04",
+              "difference": 0.0,
+              "differencePct": 0.0,
+              "passed": true
             }
           },
           "analysis": {
-            "barsCount": 261,
+            "barsCount": 260,
             "latestBar": {
               "timestamp": "2026-12-04",
               "open": 7.85,
               "high": 7.85,
-              "low": 7.73,
-              "close": 7.74,
-              "volume": 568231.0
+              "low": 7.58,
+              "close": 7.59,
+              "volume": 172551081.0
             },
             "ma": {
               "ma5": {
-                "value": 7.794,
+                "value": 7.764,
                 "direction": "向下"
               },
               "ma10": {
-                "value": 7.71,
+                "value": 7.695,
                 "direction": "向下"
               },
               "ma20": {
-                "value": 7.8705,
+                "value": 7.863,
                 "direction": "向下"
               },
               "ma60": {
-                "value": 8.495933,
+                "value": 8.626833,
                 "direction": "向下"
               }
             },
             "macd": {
-              "dif": -0.194526,
-              "dea": -0.227024,
-              "histogram": 0.064995,
+              "dif": -0.23079,
+              "dea": -0.262333,
+              "histogram": 0.063085,
               "state": "多头",
-              "histogramDirection": "扩大",
+              "histogramDirection": "缩小",
               "previous": {
-                "dif": -0.203833,
-                "dea": -0.235148,
-                "histogram": 0.06263
+                "dif": -0.229917,
+                "dea": -0.270219,
+                "histogram": 0.080604
               }
             },
-            "rsi14": 39.1532,
+            "rsi14": 34.125,
             "boll20": {
-              "upper": 8.399101,
-              "middle": 7.8705,
-              "lower": 7.341899,
+              "upper": 8.40293,
+              "middle": 7.863,
+              "lower": 7.32307,
               "position": "中轨下方",
-              "bandwidthPct": 13.432463
+              "bandwidthPct": 13.733426
             },
             "volume": {
-              "latest": 568231.0,
-              "average5": 1285141.4,
-              "average20": 1441818.05,
-              "ratioToAverage5": 0.4422,
-              "ratioToAverage20": 0.3941
+              "latest": 172551081.0,
+              "average5": 151659731.2,
+              "average20": 149968201.9,
+              "ratioToAverage5": 1.1378,
+              "ratioToAverage20": 1.1506
             },
             "technicalState": {
               "label": "震荡",
