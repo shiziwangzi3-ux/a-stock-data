@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18 15:10:23",
+  "generatedAt": "2026-12-18 22:21:58",
   "timezone": "Asia/Shanghai",
   "status": "行情核准成功",
   "allowTradeAnalysis": true,
@@ -9,7 +9,7 @@
       "name": "赣锋锂业",
       "eastmoney": {
         "source": "sina",
-        "timestamp": "2026-12-18 15:10:15",
+        "timestamp": "2026-12-18 15:35:15",
         "latest": 33.64,
         "prevClose": 33.95,
         "open": 34.09,
@@ -23,7 +23,7 @@
       },
       "tencent": {
         "source": "tencent",
-        "timestamp": "2026-12-18 15:10:15",
+        "timestamp": "2026-12-18 16:14:15",
         "latest": 33.64,
         "prevClose": 33.95,
         "open": 34.09,
@@ -50,7 +50,7 @@
       "name": "中国铝业",
       "eastmoney": {
         "source": "sina",
-        "timestamp": "2026-12-18 15:10:24",
+        "timestamp": "2026-12-18 15:34:58",
         "latest": 7.84,
         "prevClose": 7.78,
         "open": 7.79,
@@ -64,7 +64,7 @@
       },
       "tencent": {
         "source": "tencent",
-        "timestamp": "2026-12-18 15:10:18",
+        "timestamp": "2026-12-18 16:15:00",
         "latest": 7.84,
         "prevClose": 7.78,
         "open": 7.79,
